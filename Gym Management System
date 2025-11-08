@@ -1,0 +1,53 @@
+1. Project Overview
+
+The Gym Management System is a web-based application designed to help gym owners and administrators efficiently manage gym operations.
+It allows users to record, update, and monitor members, trainers, attendance, payments, and membership plans — all stored securely on a local server (XAMPP/WAMP) using PHP and MySQL.
+
+2. Objectives
+
+To digitize gym record management
+
+To store all member and trainer data in one secure place
+
+To make attendance and payment tracking easier
+
+To generate reports for better decision-making
+
+To reduce manual paperwork and errors
+
+3. Key Features
+
+👥 Member Management: Add, edit, delete, and view gym members
+
+🧑‍🏫 Trainer Management: Manage trainers’ details and schedules
+
+💳 Payment Management: Record member payments and dues
+
+🗓️ Attendance Tracking: Maintain daily attendance of members
+
+📊 Reports: Generate summaries and performance reports
+
+🔐 Login System: Secure authentication for admin access
+
+4. Technology Stack
+Component	Technology
+Frontend	HTML, CSS, JavaScript
+Server	Apache (Localhost)
+Version Control	Git & GitHub
+5. Expected Outcomes
+
+A functional local web application that allows gym owners to easily manage their operations.
+
+Centralized storage of gym data with easy access and updates.
+
+Reduced time and effort for managing attendance, payments, and membership details.
+
+6. Future Enhancements
+
+Add online member registration and payment options.
+
+Create a mobile-friendly responsive interface.
+
+Integrate data backup and recovery features.
+
+Introduce analytics dashboards for gym performance tracking.
